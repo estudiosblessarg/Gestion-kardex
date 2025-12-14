@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+form {
+    margin-top: 20px;
+    max-width: 90%;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input, select {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 110%;
+    height: 50px;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+/* Estilos responsivos */
+
+@media (max-width: 768px) {
+    .container {
+        margin: 20px auto;
+        padding: 10px;
+    }
+    table {
+        font-size: 14px;
+    }
+    input, select {
+        height: 30px;
+    }
+    button {
+        height: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 10px auto;
+        padding: 5px;
+    }
+    table {
+        font-size: 12px;
+    }
+    input, select {
+        height: 25px;
+    }
+    button {
+        height: 25px;
+    }
+}
+
+@media (max-width: 320px) {
+    .container {
+        margin: 5px auto;
+        padding: 2px;
+    }
+    table {
+        font-size: 10px;
+    }
+    input, select {
+        height: 20px;
+        
+    }
+    button {
+        height: 20px;
+    }
+}
+
+/* Estilos para pantallas grandes */
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1000px;
+    }
+    table {
+        font-size: 16px;
+    }
+    input, select {
+        height: 50px;
+    }
+    button {
+        height: 50px;
+    }
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kardex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kardex</h1>
+        <div class="section">
+            <h2>Cargar Stock</h2>
+            <form id="cargar-stock-form">
+                <label for="producto">Producto:</label>
+                <input type="text" id="producto" name="producto">
+                <label for="unidad">Unidad:</label>
+                <input type="text" id="unidad" name="unidad">
+                <label for="cantidad">Cantidad:</label>
+                <input type="number" id="cantidad" name="cantidad">
+                <button id="cargar-btn">Cargar</button>
+            </form>
+        </div>
+        <div class="section">
+            <h2>Stock</h2>
+            <table id="stock-table">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Unidad</th>
+                        <th>Cantidad</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="stock-body">
+                </tbody>
+            </table>
+        </div>
+        <div class="section">
+            <h2>Ventas</h2>
+            <form id="venta-form">
+                <label for="producto-venta">Producto:</label>
+                <select id="producto-venta" name="producto-venta">
+                </select>
+                <label for="cantidad-venta">Cantidad:</label>
+                <input type="number" id="cantidad-venta" name="cantidad-venta">
+                <button id="vender-btn">Vender</button>
+            </form>
+        </div>
+        <div class="section">
+            <h2>Kardex</h2>
+            <table id="kardex-table">
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Unidad</th>
+                        <th>Existencia inicial</th>
+                        <th>Entradas</th>
+                        <th>Salidas</th>
+                        <th>Existencia final</th>
+                    </tr>
+                </thead>
+                <tbody id="kardex-body">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="kardex.js"></script>
+</body>
+</html>
